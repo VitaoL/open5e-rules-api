@@ -4,9 +4,9 @@ services:
     container_name: open5e_db
     restart: unless-stopped
     environment:
-      POSTGRES_USER: madivh
-      POSTGRES_PASSWORD: 1234
-      POSTGRES_DB: open5e_db
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: ${POSTGRES_DB}
     ports:
       - "5432:5432"
     volumes:
